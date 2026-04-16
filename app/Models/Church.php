@@ -10,6 +10,7 @@ class Church extends Model
         'name',
         'code',
         'logo',
+        'primary_color',
         'is_active',
     ];
 

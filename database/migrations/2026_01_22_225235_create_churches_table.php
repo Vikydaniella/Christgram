@@ -13,6 +13,7 @@ return new class extends Migration
             $table->string('name');
             $table->string('code')->unique();
             $table->string('logo')->nullable();
+            $table->string('primary_color')->default('#10b981');
             $table->boolean('is_active')->default(true);
             $table->timestamps();
         });
